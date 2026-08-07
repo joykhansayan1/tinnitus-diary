@@ -49,7 +49,7 @@
   <li>Flare events: date, start time, duration, severity, and a suspected trigger</li>
   <li>App settings such as your reminder time and whether Face ID lock is enabled</li>
 </ul>
-<p>All of it is stored locally, in the app's own sandboxed container on your device, using Apple's SwiftData framework with complete file protection. It is not written to iCloud, it is not synced between devices, and it is not backed up to any server operated by us.</p>
+<p>All of it is stored locally, in the app's own sandboxed container on your device, using Apple's SwiftData framework, with file protection so it is encrypted whenever your device is locked. It is not written to iCloud, it is not synced between devices, and it is not backed up to any server operated by us.</p>
 
 <h2>4. No cloud sync</h2>
 <p>This app deliberately has no cloud sync feature. There is no iCloud database, no CloudKit container, and no cross-device syncing of any kind. If you delete the app, your diary is deleted with it, unless you have exported it yourself or it is included in an encrypted device backup you control.</p>
@@ -65,7 +65,7 @@
 <p>Tinnitus severity, sleep, and medication notes are sensitive health-related information. Because we never receive it, we cannot disclose it. On your device it is protected by:</p>
 <ul>
   <li>iOS app sandboxing, so other apps cannot read it</li>
-  <li>Complete file protection, so the data file is encrypted while the device is locked</li>
+  <li>File protection set to completeUnlessOpen, so the data file is encrypted whenever the device is locked</li>
   <li>An optional Face ID / Touch ID / passcode lock you can enable in Settings</li>
 </ul>
 <p>The app does not read from or write to Apple Health, and it does not request access to HealthKit.</p>
@@ -86,7 +86,7 @@
 <p>The app does not track you across apps or websites, does not use the Advertising Identifier (IDFA), and does not present the App Tracking Transparency prompt because it has nothing to ask for.</p>
 
 <h2>12. Children</h2>
-<p>Tinnitus Diary is intended for adults managing their own tinnitus and is rated 17+ because it contains medical and health information. It is not directed at children, and because it collects no data it collects no data from children either.</p>
+<p>Tinnitus Diary is intended for people managing their own tinnitus and carries an age rating that reflects the medical and health information it contains. It is not directed at children, and because it collects no data it collects no data from children either.</p>
 
 <h2>13. Your rights</h2>
 <p>Because we hold no data about you, there is nothing for us to disclose, correct, port, or erase on your behalf. You retain complete control on the device:</p>
